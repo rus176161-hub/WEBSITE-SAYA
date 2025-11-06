@@ -1,0 +1,39 @@
+body{
+    background-color: lightpink;
+}
+
+*{
+    font-family: sans-serif;
+}
+
+h1{
+    text-align: center;
+}
+
+.tabel{
+    align: center;
+    max-width: 800px;
+    margin: 0 auto;
+    background: pink;
+    padding: 20px;
+    box-shadow: 5px 5px 20px rgba(0,0,0,0.5);
+}
+
+.content{
+    line-height: 1.4;
+}
+
+.penulis{
+    text-align: center;
+    font-size: 0.9m;
+    color: #777;
+    margin-bottom: 15px;
+}
+
+b{
+    background-color: yellow;
+}
+
+p{
+    color: #555;
+}
